@@ -1,0 +1,191 @@
+{
+  "app": "asset-transfer",
+  "block_metrics": {
+    "block_count": 8,
+    "block_numbers": [
+      838,
+      839,
+      840,
+      841,
+      842,
+      843,
+      844,
+      845
+    ],
+    "block_events_observed": 8,
+    "block_creation_latency_seconds": {
+      "count": 7,
+      "min": 2.006025461,
+      "mean": 2.701023997285714,
+      "p50": 2.9249586130000003,
+      "p95": 3.043001356,
+      "max": 3.043001356
+    },
+    "commit_block_intervals_seconds": {
+      "count": 7,
+      "min": 1.999443865,
+      "mean": 2.7156853225714284,
+      "p50": 2.99358741,
+      "p95": 3.042956115,
+      "max": 3.042956115
+    },
+    "event_block_intervals_seconds": {
+      "count": 7,
+      "min": 2.006025461,
+      "mean": 2.701023997285714,
+      "p50": 2.9249586130000003,
+      "p95": 3.043001356,
+      "max": 3.043001356
+    },
+    "block_size_bytes": {
+      "count": 8,
+      "total": 94719,
+      "min": 5371,
+      "mean": 11839.875,
+      "p50": 13989,
+      "p95": 13999,
+      "max": 13999
+    },
+    "tx_size_bytes": {
+      "proposal_bytes": {
+        "count": 20,
+        "total": 24646,
+        "min": 1231,
+        "mean": 1232.3,
+        "p50": 1232,
+        "p95": 1236,
+        "max": 1236
+      },
+      "endorsement_bytes": {
+        "count": 20,
+        "total": 86065,
+        "min": 4300,
+        "mean": 4303.25,
+        "p50": 4302,
+        "p95": 4310,
+        "max": 4311
+      },
+      "tx_bytes": {
+        "count": 20,
+        "total": 87519,
+        "min": 4373,
+        "mean": 4375.95,
+        "p50": 4374,
+        "p95": 4383,
+        "max": 4384
+      }
+    },
+    "blocks": [
+      {
+        "block_number": 838,
+        "first_observed_at": "2026-12-03T00:55:57.60586828Z",
+        "event_observed_at": "2026-12-03T00:55:57.71045442Z",
+        "block_bytes": 13992,
+        "event_tx_count": 3,
+        "commit_count": 3,
+        "total_tx_bytes": 13124,
+        "total_proposal_bytes": 3696
+      },
+      {
+        "block_number": 839,
+        "first_observed_at": "2026-12-03T00:56:00.629688237Z",
+        "event_observed_at": "2026-12-03T00:56:00.635413033Z",
+        "block_bytes": 9691,
+        "event_tx_count": 2,
+        "commit_count": 2,
+        "total_tx_bytes": 8758,
+        "total_proposal_bytes": 2466
+      },
+      {
+        "block_number": 840,
+        "first_observed_at": "2026-12-03T00:56:02.629132102Z",
+        "event_observed_at": "2026-12-03T00:56:02.730293522Z",
+        "block_bytes": 13991,
+        "event_tx_count": 3,
+        "commit_count": 3,
+        "total_tx_bytes": 13123,
+        "total_proposal_bytes": 3696
+      },
+      {
+        "block_number": 841,
+        "first_observed_at": "2026-12-03T00:56:05.622719512Z",
+        "event_observed_at": "2026-12-03T00:56:05.634764273Z",
+        "block_bytes": 13999,
+        "event_tx_count": 3,
+        "commit_count": 3,
+        "total_tx_bytes": 13131,
+        "total_proposal_bytes": 3698
+      },
+      {
+        "block_number": 842,
+        "first_observed_at": "2026-12-03T00:56:08.631969982Z",
+        "event_observed_at": "2026-12-03T00:56:08.631894332Z",
+        "block_bytes": 13997,
+        "event_tx_count": 3,
+        "commit_count": 3,
+        "total_tx_bytes": 13130,
+        "total_proposal_bytes": 3699
+      },
+      {
+        "block_number": 843,
+        "first_observed_at": "2026-12-03T00:56:11.674926097Z",
+        "event_observed_at": "2026-12-03T00:56:11.674895688Z",
+        "block_bytes": 13989,
+        "event_tx_count": 3,
+        "commit_count": 3,
+        "total_tx_bytes": 13122,
+        "total_proposal_bytes": 3693
+      },
+      {
+        "block_number": 844,
+        "first_observed_at": "2026-12-03T00:56:14.603574219Z",
+        "event_observed_at": "2026-12-03T00:56:14.61159694Z",
+        "block_bytes": 9689,
+        "event_tx_count": 2,
+        "commit_count": 2,
+        "total_tx_bytes": 8757,
+        "total_proposal_bytes": 2466
+      },
+      {
+        "block_number": 845,
+        "first_observed_at": "2026-12-03T00:56:16.615665538Z",
+        "event_observed_at": "2026-12-03T00:56:16.617622401Z",
+        "block_bytes": 5371,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 4374,
+        "total_proposal_bytes": 1232
+      }
+    ]
+  },
+  "cohort_received_bytes": 99248,
+  "cohort_seconds": 21.258904815,
+  "cohort_sent_bytes": 168476,
+  "crypto_mode": "baseline-classical",
+  "measurement_received_bytes": 92967,
+  "measurement_seconds": 20.000532852,
+  "measurement_sent_bytes": 140596,
+  "per_transaction_definition": "gRPC request/response messages including 5-byte gRPC framing; excludes HTTP/2/TLS",
+  "scope": "client to Org1 Gateway only; peer/orderer links excluded",
+  "signature_scheme": "ecdsa-p256",
+  "transport_definition": "TCP payload including TLS and HTTP/2; excludes TCP/IP headers, ACKs, retransmissions",
+  "workflow_metrics": {
+    "app": "asset-transfer",
+    "workflows_scheduled": 20,
+    "workflows_completed": 20,
+    "workflows_failed": 0,
+    "workflows_verified": 20,
+    "cohort_seconds": 21.258904815,
+    "workflows_per_second": 0.9407822356816926,
+    "measurement_seconds": 20.000532852,
+    "measurement_workflows_per_second": 0.9499746902043188,
+    "workflow_latency_seconds": {
+      "count": 20,
+      "min": 0.323558741,
+      "mean": 1.43117899215,
+      "p50": 1.267114279,
+      "p95": 2.275063439,
+      "max": 2.312457422
+    }
+  }
+}

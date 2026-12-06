@@ -1,0 +1,1131 @@
+{
+  "block_metrics": {
+    "block_count": 25,
+    "block_numbers": [
+      670,
+      671,
+      672,
+      673,
+      674,
+      675,
+      676,
+      677,
+      678,
+      679,
+      680,
+      681,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692,
+      693,
+      694
+    ],
+    "block_events_observed": 25,
+    "block_creation_latency_seconds": {
+      "count": 24,
+      "min": 2.031385166,
+      "mean": 2.0628732412499997,
+      "p50": 2.057296857,
+      "p95": 2.089920894,
+      "max": 2.141472922
+    },
+    "commit_block_intervals_seconds": {
+      "count": 24,
+      "min": 2.041978829,
+      "mean": 2.0635884239166664,
+      "p50": 2.057298243,
+      "p95": 2.089746453,
+      "max": 2.141557531
+    },
+    "event_block_intervals_seconds": {
+      "count": 24,
+      "min": 2.031385166,
+      "mean": 2.0628732412499997,
+      "p50": 2.057296857,
+      "p95": 2.089920894,
+      "max": 2.141472922
+    },
+    "block_size_bytes": {
+      "count": 25,
+      "total": 223469,
+      "min": 5123,
+      "mean": 8938.76,
+      "p50": 9189,
+      "p95": 9859,
+      "max": 9862
+    },
+    "tx_size_bytes": {
+      "proposal_bytes": {
+        "count": 25,
+        "total": 75796,
+        "min": 1154,
+        "mean": 3031.84,
+        "p50": 3106,
+        "p95": 3157,
+        "max": 3157
+      },
+      "endorsement_bytes": {
+        "count": 25,
+        "total": 182657,
+        "min": 4053,
+        "mean": 7306.28,
+        "p50": 7533,
+        "p95": 8207,
+        "max": 8208
+      },
+      "tx_bytes": {
+        "count": 25,
+        "total": 198530,
+        "min": 4126,
+        "mean": 7941.2,
+        "p50": 8193,
+        "p95": 8862,
+        "max": 8865
+      }
+    },
+    "blocks": [
+      {
+        "block_number": 670,
+        "first_observed_at": "2026-12-04T23:30:18.24891013Z",
+        "event_observed_at": "2026-12-04T23:30:18.266023969Z",
+        "block_bytes": 8236,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 7239,
+        "total_proposal_bytes": 3005
+      },
+      {
+        "block_number": 671,
+        "first_observed_at": "2026-12-04T23:30:20.297348208Z",
+        "event_observed_at": "2026-12-04T23:30:20.297409135Z",
+        "block_bytes": 8239,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 7241,
+        "total_proposal_bytes": 3003
+      },
+      {
+        "block_number": 672,
+        "first_observed_at": "2026-12-04T23:30:22.364609198Z",
+        "event_observed_at": "2026-12-04T23:30:22.364629747Z",
+        "block_bytes": 5123,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 4126,
+        "total_proposal_bytes": 1154
+      },
+      {
+        "block_number": 673,
+        "first_observed_at": "2026-12-04T23:30:24.432407212Z",
+        "event_observed_at": "2026-12-04T23:30:24.432502223Z",
+        "block_bytes": 8451,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 7453,
+        "total_proposal_bytes": 3085
+      },
+      {
+        "block_number": 674,
+        "first_observed_at": "2026-12-04T23:30:26.476284219Z",
+        "event_observed_at": "2026-12-04T23:30:26.476298747Z",
+        "block_bytes": 8454,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 7456,
+        "total_proposal_bytes": 3074
+      },
+      {
+        "block_number": 675,
+        "first_observed_at": "2026-12-04T23:30:28.518263048Z",
+        "event_observed_at": "2026-12-04T23:30:28.518561773Z",
+        "block_bytes": 8453,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 7455,
+        "total_proposal_bytes": 3083
+      },
+      {
+        "block_number": 676,
+        "first_observed_at": "2026-12-04T23:30:30.577209672Z",
+        "event_observed_at": "2026-12-04T23:30:30.57724881Z",
+        "block_bytes": 8453,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 7455,
+        "total_proposal_bytes": 3073
+      },
+      {
+        "block_number": 677,
+        "first_observed_at": "2026-12-04T23:30:32.634212219Z",
+        "event_observed_at": "2026-12-04T23:30:32.634320701Z",
+        "block_bytes": 9310,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8312,
+        "total_proposal_bytes": 3106
+      },
+      {
+        "block_number": 678,
+        "first_observed_at": "2026-12-04T23:30:34.72097073Z",
+        "event_observed_at": "2026-12-04T23:30:34.721002878Z",
+        "block_bytes": 9311,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8313,
+        "total_proposal_bytes": 3103
+      },
+      {
+        "block_number": 679,
+        "first_observed_at": "2026-12-04T23:30:36.775539448Z",
+        "event_observed_at": "2026-12-04T23:30:36.775573699Z",
+        "block_bytes": 9189,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8193,
+        "total_proposal_bytes": 3150
+      },
+      {
+        "block_number": 680,
+        "first_observed_at": "2026-12-04T23:30:38.843485045Z",
+        "event_observed_at": "2026-12-04T23:30:38.843403182Z",
+        "block_bytes": 9682,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8684,
+        "total_proposal_bytes": 3145
+      },
+      {
+        "block_number": 681,
+        "first_observed_at": "2026-12-04T23:30:40.928189369Z",
+        "event_observed_at": "2026-12-04T23:30:40.928145598Z",
+        "block_bytes": 9862,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8865,
+        "total_proposal_bytes": 3157
+      },
+      {
+        "block_number": 682,
+        "first_observed_at": "2026-12-04T23:30:42.993109384Z",
+        "event_observed_at": "2026-12-04T23:30:42.993135915Z",
+        "block_bytes": 9187,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8189,
+        "total_proposal_bytes": 3153
+      },
+      {
+        "block_number": 683,
+        "first_observed_at": "2026-12-04T23:30:45.038036782Z",
+        "event_observed_at": "2026-12-04T23:30:45.03822781Z",
+        "block_bytes": 9683,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8685,
+        "total_proposal_bytes": 3146
+      },
+      {
+        "block_number": 684,
+        "first_observed_at": "2026-12-04T23:30:47.082850675Z",
+        "event_observed_at": "2026-12-04T23:30:47.082908161Z",
+        "block_bytes": 9859,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8862,
+        "total_proposal_bytes": 3154
+      },
+      {
+        "block_number": 685,
+        "first_observed_at": "2026-12-04T23:30:49.138819306Z",
+        "event_observed_at": "2026-12-04T23:30:49.138844549Z",
+        "block_bytes": 9069,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8071,
+        "total_proposal_bytes": 3146
+      },
+      {
+        "block_number": 686,
+        "first_observed_at": "2026-12-04T23:30:51.191372112Z",
+        "event_observed_at": "2026-12-04T23:30:51.191312966Z",
+        "block_bytes": 9635,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8638,
+        "total_proposal_bytes": 3157
+      },
+      {
+        "block_number": 687,
+        "first_observed_at": "2026-12-04T23:30:53.252056496Z",
+        "event_observed_at": "2026-12-04T23:30:53.252437231Z",
+        "block_bytes": 9066,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8069,
+        "total_proposal_bytes": 3147
+      },
+      {
+        "block_number": 688,
+        "first_observed_at": "2026-12-04T23:30:55.310834525Z",
+        "event_observed_at": "2026-12-04T23:30:55.310846584Z",
+        "block_bytes": 9633,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8635,
+        "total_proposal_bytes": 3155
+      },
+      {
+        "block_number": 689,
+        "first_observed_at": "2026-12-04T23:30:57.358189556Z",
+        "event_observed_at": "2026-12-04T23:30:57.358196317Z",
+        "block_bytes": 8648,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 7651,
+        "total_proposal_bytes": 3083
+      },
+      {
+        "block_number": 690,
+        "first_observed_at": "2026-12-04T23:30:59.447936009Z",
+        "event_observed_at": "2026-12-04T23:30:59.448117211Z",
+        "block_bytes": 9255,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8257,
+        "total_proposal_bytes": 3144
+      },
+      {
+        "block_number": 691,
+        "first_observed_at": "2026-12-04T23:31:01.528230192Z",
+        "event_observed_at": "2026-12-04T23:31:01.528256882Z",
+        "block_bytes": 9385,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8388,
+        "total_proposal_bytes": 3073
+      },
+      {
+        "block_number": 692,
+        "first_observed_at": "2026-12-04T23:31:03.585528435Z",
+        "event_observed_at": "2026-12-04T23:31:03.585553739Z",
+        "block_bytes": 8648,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 7650,
+        "total_proposal_bytes": 3085
+      },
+      {
+        "block_number": 693,
+        "first_observed_at": "2026-12-04T23:31:05.633474773Z",
+        "event_observed_at": "2026-12-04T23:31:05.633508837Z",
+        "block_bytes": 9254,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8257,
+        "total_proposal_bytes": 3146
+      },
+      {
+        "block_number": 694,
+        "first_observed_at": "2026-12-04T23:31:07.775032304Z",
+        "event_observed_at": "2026-12-04T23:31:07.774981759Z",
+        "block_bytes": 9384,
+        "event_tx_count": 1,
+        "commit_count": 1,
+        "total_tx_bytes": 8386,
+        "total_proposal_bytes": 3069
+      }
+    ]
+  },
+  "client_gateway_mbps": 0.09505478159688553,
+  "crypto_mode": "pq-unaggregated",
+  "function_timings": [
+    {
+      "name": "basic:CreateAsset (setup)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.036634188,
+        "mean": 2.042106633,
+        "p50": 2.036634188,
+        "p95": 2.047579078,
+        "max": 2.047579078
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.004724466,
+        "mean": 0.005155049,
+        "p50": 0.004724466,
+        "p95": 0.005585632,
+        "max": 0.005585632
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.001622463,
+        "mean": 0.0016724135,
+        "p50": 0.001622463,
+        "p95": 0.001722364,
+        "max": 0.001722364
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.030078978,
+        "mean": 2.0351981290000003,
+        "p50": 2.030078978,
+        "p95": 2.04031728,
+        "max": 2.04031728
+      },
+      "mean_tx_bytes": 7454,
+      "mean_proposal_bytes": 3084,
+      "mean_endorsement_bytes": 6795.5
+    },
+    {
+      "name": "basic:ReadAsset (query)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 0.002319222,
+        "mean": 0.0027102235,
+        "p50": 0.002319222,
+        "p95": 0.003101225,
+        "max": 0.003101225
+      },
+      "endorse_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "submit_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "commit_seconds": {
+        "count": 0,
+        "missing": true
+      }
+    },
+    {
+      "name": "basic:TransferAsset (tx)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.036746126,
+        "mean": 2.046733772,
+        "p50": 2.036746126,
+        "p95": 2.056721418,
+        "max": 2.056721418
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.008448948,
+        "mean": 0.0089852315,
+        "p50": 0.008448948,
+        "p95": 0.009521515,
+        "max": 0.009521515
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.002323945,
+        "mean": 0.002572708,
+        "p50": 0.002323945,
+        "p95": 0.002821471,
+        "max": 0.002821471
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.024292665,
+        "mean": 2.035063697,
+        "p50": 2.024292665,
+        "p95": 2.045834729,
+        "max": 2.045834729
+      },
+      "mean_tx_bytes": 7455.5,
+      "mean_proposal_bytes": 3073.5,
+      "mean_endorsement_bytes": 6797
+    },
+    {
+      "name": "paymentexchange:AcceptOffer (tx)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.077546948,
+        "mean": 2.110043009,
+        "p50": 2.077546948,
+        "p95": 2.1425390699999998,
+        "max": 2.1425390699999998
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.017270236,
+        "mean": 0.034205055,
+        "p50": 0.017270236,
+        "p95": 0.051139874,
+        "max": 0.051139874
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.002032717,
+        "mean": 0.0021382705,
+        "p50": 0.002032717,
+        "p95": 0.002243824,
+        "max": 0.002243824
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.024299963,
+        "mean": 2.073614159,
+        "p50": 2.024299963,
+        "p95": 2.122928355,
+        "max": 2.122928355
+      },
+      "mean_tx_bytes": 8387,
+      "mean_proposal_bytes": 3071,
+      "mean_endorsement_bytes": 7727.5
+    },
+    {
+      "name": "paymentexchange:Asset (query)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 0.003082107,
+        "mean": 0.003701966,
+        "p50": 0.003082107,
+        "p95": 0.004321825,
+        "max": 0.004321825
+      },
+      "endorse_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "submit_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "commit_seconds": {
+        "count": 0,
+        "missing": true
+      }
+    },
+    {
+      "name": "paymentexchange:Channel (query)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 0.004324804,
+        "mean": 0.0046147765,
+        "p50": 0.004324804,
+        "p95": 0.004904749,
+        "max": 0.004904749
+      },
+      "endorse_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "submit_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "commit_seconds": {
+        "count": 0,
+        "missing": true
+      }
+    },
+    {
+      "name": "paymentexchange:ClaimChannel (tx)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.04352073,
+        "mean": 2.0551561775,
+        "p50": 2.04352073,
+        "p95": 2.066791625,
+        "max": 2.066791625
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.011927163,
+        "mean": 0.012517246499999999,
+        "p50": 0.011927163,
+        "p95": 0.01310733,
+        "max": 0.01310733
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.001998448,
+        "mean": 0.0021260495000000003,
+        "p50": 0.001998448,
+        "p95": 0.002253651,
+        "max": 0.002253651
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.029256153,
+        "mean": 2.0404177095,
+        "p50": 2.029256153,
+        "p95": 2.051579266,
+        "max": 2.051579266
+      },
+      "mean_tx_bytes": 8684.5,
+      "mean_proposal_bytes": 3145.5,
+      "mean_endorsement_bytes": 8024.5
+    },
+    {
+      "name": "paymentexchange:ClaimSwap (tx)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.051248008,
+        "mean": 2.0532745235,
+        "p50": 2.051248008,
+        "p95": 2.055301039,
+        "max": 2.055301039
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.012855205,
+        "mean": 0.0200534415,
+        "p50": 0.012855205,
+        "p95": 0.027251678,
+        "max": 0.027251678
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.001741384,
+        "mean": 0.001845864,
+        "p50": 0.001741384,
+        "p95": 0.001950344,
+        "max": 0.001950344
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.026033473,
+        "mean": 2.031296837,
+        "p50": 2.026033473,
+        "p95": 2.036560201,
+        "max": 2.036560201
+      },
+      "mean_tx_bytes": 8636.5,
+      "mean_proposal_bytes": 3156,
+      "mean_endorsement_bytes": 7978
+    },
+    {
+      "name": "paymentexchange:CooperativeClose (tx)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.04253791,
+        "mean": 2.062767203,
+        "p50": 2.04253791,
+        "p95": 2.082996496,
+        "max": 2.082996496
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.015394981,
+        "mean": 0.0166919775,
+        "p50": 0.015394981,
+        "p95": 0.017988974,
+        "max": 0.017988974
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.001808103,
+        "mean": 0.0020309875,
+        "p50": 0.001808103,
+        "p95": 0.002253872,
+        "max": 0.002253872
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.022644366,
+        "mean": 2.0439482085,
+        "p50": 2.022644366,
+        "p95": 2.065252051,
+        "max": 2.065252051
+      },
+      "mean_tx_bytes": 8863.5,
+      "mean_proposal_bytes": 3155.5,
+      "mean_endorsement_bytes": 8207.5
+    },
+    {
+      "name": "paymentexchange:CreateAsset (setup)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.03843657,
+        "mean": 2.0421974955,
+        "p50": 2.03843657,
+        "p95": 2.045958421,
+        "max": 2.045958421
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.007445405,
+        "mean": 0.008102408,
+        "p50": 0.007445405,
+        "p95": 0.008759411,
+        "max": 0.008759411
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.001839617,
+        "mean": 0.001840713,
+        "p50": 0.001839617,
+        "p95": 0.001841809,
+        "max": 0.001841809
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.0277358,
+        "mean": 2.032176709,
+        "p50": 2.0277358,
+        "p95": 2.036617618,
+        "max": 2.036617618
+      },
+      "mean_tx_bytes": 7650.5,
+      "mean_proposal_bytes": 3084,
+      "mean_endorsement_bytes": 6993
+    },
+    {
+      "name": "paymentexchange:LockSwap (tx)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.048384262,
+        "mean": 2.0501164195,
+        "p50": 2.048384262,
+        "p95": 2.051848577,
+        "max": 2.051848577
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.010959132,
+        "mean": 0.012692321999999999,
+        "p50": 0.010959132,
+        "p95": 0.014425512,
+        "max": 0.014425512
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.001985256,
+        "mean": 0.0038002419999999997,
+        "p50": 0.001985256,
+        "p95": 0.005615228,
+        "max": 0.005615228
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.031732568,
+        "mean": 2.0335212945,
+        "p50": 2.031732568,
+        "p95": 2.035310021,
+        "max": 2.035310021
+      },
+      "mean_tx_bytes": 8070,
+      "mean_proposal_bytes": 3146.5,
+      "mean_endorsement_bytes": 7410.5
+    },
+    {
+      "name": "paymentexchange:Offer (query)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 0.003830125,
+        "mean": 0.0039753955,
+        "p50": 0.003830125,
+        "p95": 0.004120666,
+        "max": 0.004120666
+      },
+      "endorse_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "submit_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "commit_seconds": {
+        "count": 0,
+        "missing": true
+      }
+    },
+    {
+      "name": "paymentexchange:OpenChannel (tx)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.036643015,
+        "mean": 2.0442291480000003,
+        "p50": 2.036643015,
+        "p95": 2.051815281,
+        "max": 2.051815281
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.011640117,
+        "mean": 0.011789369000000001,
+        "p50": 0.011640117,
+        "p95": 0.011938621,
+        "max": 0.011938621
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.001861048,
+        "mean": 0.0019202454999999998,
+        "p50": 0.001861048,
+        "p95": 0.001979443,
+        "max": 0.001979443
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.023050393,
+        "mean": 2.0304311535000004,
+        "p50": 2.023050393,
+        "p95": 2.037811914,
+        "max": 2.037811914
+      },
+      "mean_tx_bytes": 8191,
+      "mean_proposal_bytes": 3151.5,
+      "mean_endorsement_bytes": 7532.5
+    },
+    {
+      "name": "paymentexchange:OpenOffer (tx)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.046559305,
+        "mean": 2.067284718,
+        "p50": 2.046559305,
+        "p95": 2.088010131,
+        "max": 2.088010131
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.013894725,
+        "mean": 0.014265221500000001,
+        "p50": 0.013894725,
+        "p95": 0.014635718,
+        "max": 0.014635718
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.001955769,
+        "mean": 0.002292507,
+        "p50": 0.001955769,
+        "p95": 0.002629245,
+        "max": 0.002629245
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.030586385,
+        "mean": 2.0506189155,
+        "p50": 2.030586385,
+        "p95": 2.070651446,
+        "max": 2.070651446
+      },
+      "mean_tx_bytes": 8257,
+      "mean_proposal_bytes": 3145,
+      "mean_endorsement_bytes": 7602
+    },
+    {
+      "name": "paymentexchange:Pay (tx)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.050847474,
+        "mean": 2.0644493424999997,
+        "p50": 2.050847474,
+        "p95": 2.078051211,
+        "max": 2.078051211
+      },
+      "endorse_seconds": {
+        "count": 2,
+        "min": 0.01677222,
+        "mean": 0.025094815,
+        "p50": 0.01677222,
+        "p95": 0.03341741,
+        "max": 0.03341741
+      },
+      "submit_seconds": {
+        "count": 2,
+        "min": 0.002416167,
+        "mean": 0.002585694,
+        "p50": 0.002416167,
+        "p95": 0.002755221,
+        "max": 0.002755221
+      },
+      "commit_seconds": {
+        "count": 2,
+        "min": 2.03159197,
+        "mean": 2.036698359,
+        "p50": 2.03159197,
+        "p95": 2.041804748,
+        "max": 2.041804748
+      },
+      "mean_tx_bytes": 8312.5,
+      "mean_proposal_bytes": 3104.5,
+      "mean_endorsement_bytes": 7653.5
+    },
+    {
+      "name": "paymentexchange:Receipt (query)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 0.005072932,
+        "mean": 0.00580548,
+        "p50": 0.005072932,
+        "p95": 0.006538028,
+        "max": 0.006538028
+      },
+      "endorse_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "submit_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "commit_seconds": {
+        "count": 0,
+        "missing": true
+      }
+    },
+    {
+      "name": "paymentexchange:Register (setup)",
+      "count": 3,
+      "valid_count": 3,
+      "total_seconds": {
+        "count": 3,
+        "min": 2.031799496,
+        "mean": 2.0438754736666667,
+        "p50": 2.046033686,
+        "p95": 2.053793239,
+        "max": 2.053793239
+      },
+      "endorse_seconds": {
+        "count": 3,
+        "min": 0.007617426,
+        "mean": 0.011482637333333332,
+        "p50": 0.009504964,
+        "p95": 0.017325522,
+        "max": 0.017325522
+      },
+      "submit_seconds": {
+        "count": 3,
+        "min": 0.001950958,
+        "mean": 0.0025637696666666668,
+        "p50": 0.002126329,
+        "p95": 0.003614022,
+        "max": 0.003614022
+      },
+      "commit_seconds": {
+        "count": 3,
+        "min": 2.022170652,
+        "mean": 2.0293705746666664,
+        "p50": 2.032815133,
+        "p95": 2.033125939,
+        "max": 2.033125939
+      },
+      "mean_tx_bytes": 6202,
+      "mean_proposal_bytes": 2387.3333333333335,
+      "mean_endorsement_bytes": 5738
+    },
+    {
+      "name": "paymentexchange:Swap (query)",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 0.005296064,
+        "mean": 0.0052962355,
+        "p50": 0.005296064,
+        "p95": 0.005296407,
+        "max": 0.005296407
+      },
+      "endorse_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "submit_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "commit_seconds": {
+        "count": 0,
+        "missing": true
+      }
+    },
+    {
+      "name": "paymentexchange:TotalSupply (query)",
+      "count": 1,
+      "valid_count": 1,
+      "total_seconds": {
+        "count": 1,
+        "min": 0.004145625,
+        "mean": 0.004145625,
+        "p50": 0.004145625,
+        "p95": 0.004145625,
+        "max": 0.004145625
+      },
+      "endorse_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "submit_seconds": {
+        "count": 0,
+        "missing": true
+      },
+      "commit_seconds": {
+        "count": 0,
+        "missing": true
+      }
+    }
+  ],
+  "measurement_received_bytes": 179690,
+  "measurement_sent_bytes": 360160,
+  "mode": "two-party",
+  "network_profile": "unshaped",
+  "parties": 2,
+  "rounds_per_workflow": 2,
+  "run_id": "two-party-pq-falcon512-20261204T233004-r3-unshaped",
+  "setup_connect_seconds": 0.066942991,
+  "setup_exchange_seconds": 6.189710625,
+  "setup_total_seconds": 6.256653616,
+  "signature_scheme": "falcon512",
+  "total_experiment_seconds": 51.845201067,
+  "workflow_timings": [
+    {
+      "name": "asset-transfer",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 4.096237581,
+        "mean": 4.0986608675,
+        "p50": 4.096237581,
+        "p95": 4.101084154,
+        "max": 4.101084154
+      },
+      "endorse_seconds": {
+        "count": 0
+      },
+      "submit_seconds": {
+        "count": 0
+      },
+      "commit_seconds": {
+        "count": 0
+      }
+    },
+    {
+      "name": "channel",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 6.148475159,
+        "mean": 6.1743951215,
+        "p50": 6.148475159,
+        "p95": 6.200315084,
+        "max": 6.200315084
+      },
+      "endorse_seconds": {
+        "count": 0
+      },
+      "submit_seconds": {
+        "count": 0
+      },
+      "commit_seconds": {
+        "count": 0
+      }
+    },
+    {
+      "name": "fair-exchange-dvp",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 6.219103686,
+        "mean": 6.2466000915,
+        "p50": 6.219103686,
+        "p95": 6.274096497,
+        "max": 6.274096497
+      },
+      "endorse_seconds": {
+        "count": 0
+      },
+      "submit_seconds": {
+        "count": 0
+      },
+      "commit_seconds": {
+        "count": 0
+      }
+    },
+    {
+      "name": "fair-exchange-htlc",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 4.109050317,
+        "mean": 4.113867814000001,
+        "p50": 4.109050317,
+        "p95": 4.118685311,
+        "max": 4.118685311
+      },
+      "endorse_seconds": {
+        "count": 0
+      },
+      "submit_seconds": {
+        "count": 0
+      },
+      "commit_seconds": {
+        "count": 0
+      }
+    },
+    {
+      "name": "payment",
+      "count": 2,
+      "valid_count": 2,
+      "total_seconds": {
+        "count": 2,
+        "min": 2.058537877,
+        "mean": 2.0779918425,
+        "p50": 2.058537877,
+        "p95": 2.097445808,
+        "max": 2.097445808
+      },
+      "endorse_seconds": {
+        "count": 0
+      },
+      "submit_seconds": {
+        "count": 0
+      },
+      "commit_seconds": {
+        "count": 0
+      }
+    }
+  ],
+  "workload_wall_seconds": 45.434852697
+}

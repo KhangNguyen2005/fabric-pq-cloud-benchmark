@@ -1,0 +1,18 @@
+/pilot
+__pycache__/
+*.py[cod]
+/cloud/cloud-env.json
+*.log
+*.tmp
+
+# Ignore ad-hoc future result runs while keeping curated published results tracked
+/results/*
+!/results/two-party-pq-falcon512-consistency-20261205T011200/
+!/results/two-party-pq-falcon512-20261204T231905-r1/
+!/results/two-party-pq-falcon512-20261204T232437-r2/
+!/results/two-party-pq-falcon512-20261204T233004-r3/
+!/results/two-party-consistency-20261203T012129/
+!/results/two-party-20261203T012137/
+!/results/two-party-20261203T012716/
+!/results/two-party-20261203T013249/
+!/results/cloud-small-20261203T005132/

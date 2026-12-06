@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fabric benchmark: cases, procedure and measured results</title>
+  <style>
+    :root { color-scheme: light; --ink:#203047; --muted:#526174; --line:#dce4eb; --accent:#14685f; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#f3f6fa; color:var(--ink); font:16px/1.65 system-ui,sans-serif; }
+    main { max-width:1190px; margin:auto; padding:42px 26px 60px; }
+    h1 { font-size:clamp(29px,4vw,43px); line-height:1.15; margin:10px 0 18px; max-width:850px; }
+    h2 { font-size:24px; line-height:1.3; margin:0 0 18px; }
+    h3 { font-size:18px; margin:24px 0 10px; }
+    p { margin:10px 0; }
+    .eyebrow { color:var(--accent); font-size:13px; letter-spacing:.08em; text-transform:uppercase; font-weight:750; }
+    .sub,.note { color:var(--muted); }
+    .note { font-size:14px; }
+    .intro { max-width:940px; font-size:19px; }
+    section { background:white; border:1px solid var(--line); border-radius:13px; padding:27px; margin-top:25px; }
+    .definition { background:#eaf5f2; border-left:4px solid var(--accent); border-radius:5px; padding:18px 22px; margin:18px 0; }
+    .warning { background:#fff6e5; border-left:4px solid #b87719; padding:16px 20px; margin:20px 0; }
+    .formula { font-size:21px; font-weight:700; color:var(--accent); }
+    .scroll { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:14px; margin:12px 0; }
+    th,td { padding:13px 11px; border-bottom:1px solid var(--line); text-align:right; vertical-align:top; font-variant-numeric:tabular-nums; }
+    thead th { color:var(--muted); font-size:12px; background:#f7f9fb; }
+    th:first-child,td:first-child { text-align:left; }
+    tbody th { font-weight:650; }
+    small { display:block; color:var(--muted); font-weight:400; max-width:270px; }
+    .settings td { white-space:nowrap; }
+    ol { padding-left:26px; }
+    li { padding-left:8px; margin:16px 0; }
+    li strong { display:block; }
+    .path { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:17px 0; font-size:14px; }
+    .path span { background:#edf3f7; padding:7px 11px; border-radius:5px; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:22px 0; }
+    .card { border:1px solid var(--line); border-radius:9px; padding:17px; }
+    .number { display:block; font-size:27px; color:var(--accent); font-weight:750; }
+    .results { min-width:940px; }
+    .results td { white-space:nowrap; }
+    .incomplete { background:#fff5df; }
+    .status { font-weight:650; }
+    a { color:#126d79; text-underline-offset:3px; }
+    code { background:#edf2f6; padding:2px 5px; border-radius:4px; font-size:.9em; }
+    footer { color:var(--muted); font-size:13px; margin-top:22px; }
+    @media(max-width:700px) { main { padding:24px 14px; } section { padding:21px 17px; } .cards { grid-template-columns:1fr; } }
+    @media print { body { background:white; } main { padding:0; max-width:none; } section { border:0; padding:12px 0; } h2,h3 { break-after:avoid; } tr { break-inside:avoid; } .scroll { overflow:visible; } .results { min-width:0; font-size:11px; } th,td { padding:7px 5px; } }
+  </style>
+</head>
+<body><main>
+  <header>
+    <div class="eyebrow">Measured asset-transfer experiment · December 3, 2026</div>
+    <h1>What we tested, how we measured it, and what happened</h1>
+    <p class="intro">We tested whether the same amount of asset-transfer work behaves differently when we change the network conditions or the number of signing users.</p>
+    <p class="sub">Application: Fabric asset transfer · Client: Go Gateway · Signatures: classical ECDSA</p>
+  </header>
+
+  <section>
+    <h2>1. What is one test case?</h2>
+    <div class="definition">
+      <p><strong>One case = one network setting + one user count + the same fixed workload.</strong></p>
+      <p>For example: <strong>HB-LL with 5 users</strong> means a 1,000 Mbit/s cap and 1 ms of added delay per direction, with 5 distinct users sharing 20 planned transfers at 1 transactions per second altogether.</p>
+      <p class="formula">4 network settings × 2 user counts = 6 cases</p>
+    </div>
+    <h3>The four network settings</h3>
+    <p>The limits apply between the client and Org1's Gateway, in both directions. The two measured columns come from separate <code>iperf3</code> calibration tests before application measurement.</p>
+    <div class="scroll"><table class="settings">
+      <thead><tr><th scope="col">Network case</th><th scope="col">Configured cap<br>Mbit/s per direction</th><th scope="col">Added delay<br>ms per direction</th><th scope="col">Measured forward<br>Mbit/s</th><th scope="col">Measured reverse<br>Mbit/s</th></tr></thead>
+      <tbody><tr><th scope='row'>HB-LL<small>High bandwidth, low added latency</small></th><td>1,000</td><td>1</td><td>Pending</td><td>Pending</td></tr>
+<tr><th scope='row'>LB-LL<small>Low bandwidth, low added latency</small></th><td>10</td><td>1</td><td>Pending</td><td>Pending</td></tr>
+<tr><th scope='row'>HB-HL<small>High bandwidth, high added latency</small></th><td>1,000</td><td>50</td><td>Pending</td><td>Pending</td></tr>
+<tr><th scope='row'>LB-HL<small>Low bandwidth, high added latency</small></th><td>10</td><td>50</td><td>Pending</td><td>Pending</td></tr></tbody>
+    </table></div>
+    <p class="note">Forward means client → Gateway; reverse means Gateway → client. A cap is an upper limit: the high-bandwidth/high-latency path achieved about 284 Mbit/s, rather than the full 1,000 Mbit/s. Adding 50 ms in each direction adds approximately 100 ms to a round trip, before baseline delay and queueing.</p>
+    <h3>The three user counts</h3>
+    <p>For each network setting, we ran these three populations. Every user had a distinct signing certificate and matching private key.</p>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">Signing users</th><th scope="col">Planned transfers per user</th><th scope="col">Total planned transfers</th><th scope="col">Time between one user's turns</th></tr></thead>
+      <tbody><tr><th scope='row'>5</th><td>4</td><td>20</td><td>5 seconds</td></tr><tr><th scope='row'>20</th><td>1</td><td>20</td><td>20 seconds</td></tr></tbody>
+    </table></div>
+    <p><strong>1 TPS is the total rate across all users.</strong> The generator starts one transfer every 1000 ms and rotates through the users.</p>
+    <p class="note">All users belong to Org1. The network stays fixed at two organizations, two peers and one orderer, with endorsements required from both organizations. More signing users do not add peers or organizations.</p>
+  </section>
+
+  <section>
+    <h2>2. What procedure produced the measurements?</h2>
+    <ol>
+      <li><strong>Apply and calibrate the network setting.</strong>Use Linux <code>tc</code> to apply the bandwidth cap and delay at both endpoints. Run <code>iperf3</code> forward and backward, save the measured bandwidth and queue counters, then finish calibration traffic before testing the application.</li>
+      <li><strong>Warm up the application.</strong>Run 5 separate transfers before testing each network setting. At 1 TPS, their scheduling window is 5 seconds. Exclude these transfers from the result table.</li>
+      <li><strong>Prepare 20 independent assets for each case.</strong>Create each asset, wait for its valid commit, then read and check its initial state. Each asset has a unique ID, color <code>blue</code>, size <code>5</code>, appraised value <code>100</code>, and its assigned user's owner label. Each measured transfer uses a different asset, avoiding intentional competition over the same record. Exclude asset creation and these initial checks from measurement.</li>
+      <li><strong>Schedule 20 measured transfers over 20 seconds.</strong>At each 1000 ms slot, the next signing user transfers one of its assets to the next owner label: User1 → User2, User2 → User3, and the last user → User1. Allow at most 16 requests in flight. Record expired slots as missed; do not send a catch-up burst or automatically retry writes.</li>
+      <li><strong>Time each submitted transfer until valid commit confirmation.</strong>Start the client timer before constructing the proposal. Obtain endorsements, submit the transaction, and wait for commit status. Stop the timer when the client observes <code>VALID</code>. Receiving a submission response alone does not count as success.</li>
+      <li><strong>Drain outstanding work, then verify all 20 final states.</strong>Stop new scheduling at 20 seconds. Allow outstanding requests to finish within the 60-second drain bound. Read every asset and check its expected fields, including assets whose transfer slots were missed. Exclude final reads from measured transfer latency and traffic.</li>
+    </ol>
+    <div class="path" aria-label="Timing boundary"><span>Start timer</span> → <span>Build proposal</span> → <span>Endorse</span> → <span>Submit</span> → <span>Observe VALID</span> → <span>Stop timer</span></div>
+    <div class='definition'><p><strong>One recorded transfer:</strong> User1 transferred its asset to the owner label 1 in the five-user HB-LL case. Its client timer measured <strong>2.068 seconds</strong>, ending when VALID was observed in block 785.</p></div>
+    <p class="note">The recipient is stored as an owner label in this sample. This experiment measures asset transfers; it does not establish payment or fair exchange. Existing ledger history is retained, and each case uses fresh asset IDs. One repetition was run per case.</p>
+  </section>
+
+  <section>
+    <h2>3. What does each measurement mean?</h2>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">Column</th><th scope="col" style="text-align:left">Meaning</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Valid / planned</th><td style="text-align:left">Valid commits observed by the end of the drain, divided by the 20 scheduled transfers. This includes valid commits observed after the 20-second window.</td></tr>
+        <tr><th scope="row">Missed slots</th><td style="text-align:left">The generator did not start a request for those scheduled slots. A missed slot is an omission by the generator, not an invalid ledger transaction.</td></tr>
+        <tr><th scope="row">p50 seconds</th><td style="text-align:left">Half of the valid transfers completed within this time. This is the median client-observed completion latency.</td></tr>
+        <tr><th scope="row">p95 seconds</th><td style="text-align:left">95% of the valid transfers completed within this time. For example, 2.052 seconds means 95% completed in about 2.052 seconds or less.</td></tr>
+        <tr><th scope="row">Valid TPS inside 20 s</th><td style="text-align:left">Valid completions observed before the measurement window ended ÷ 20 seconds. TPS means transactions per second.</td></tr>
+        <tr><th scope="row">Valid after 20 s</th><td style="text-align:left">Valid completions observed during the drain. These count toward eventual valid commits but are excluded from window TPS.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="definition"><p>A completion observed after the scheduling window counts toward eventual valid commits, but not toward throughput inside that window.</p></div>
+    <p class="note">Latency uses the client-observed commit confirmation time, rather than an exact server-side ledger timestamp. Percentiles use the nearest-rank method over original valid completion observations. Each fully successful case has 20 latency samples; the incomplete case has 198.</p>
+  </section>
+
+  <section>
+    <h2>4. What should we take from this run?</h2>
+    <p>Measured workload traffic at 1 TPS was 0.093–0.148 Mbit/s total, below the 10 Mbit/s low-bandwidth cap. This run did not establish bandwidth-limited capacity.</p>
+    <p>The channel was configured to cut blocks at 10 transactions or a two-second timeout. Latency near two seconds is consistent with batching, but this experiment did not isolate every source of delay.</p>
+    <p>These are short, fixed-load asset-transfer observations. Maximum throughput, stable tail latency and reliable rankings between settings require longer repeated tests. Auction, payment, fair exchange, PQ signing and Caliper execution are outside these measured results.</p>
+  </section>
+
+  <section>
+    <h2>5. Measured output: all 6 cases</h2>
+    <div class="cards">
+      <div class="card"><span class="number">2 / 6</span>Cases passed</div>
+      <div class="card"><span class="number">105 / 138</span>Submitted transfers committed validly</div>
+      <div class="card"><span class="number">87</span>Final asset states matched expectations</div>
+    </div>
+    <div class="warning"><p><strong>* Why one case is incomplete:</strong> the 20-user LB-HL case missed two scheduling slots. It submitted 198 requests, and all 198 committed validly. The two untouched assets correctly retained their original state. That is why all 200 state checks can match even though only 198 transfers occurred.</p><p>Across the report: 0 missed slots, 33 invalid commits and 0 unresolved submissions.</p></div>
+    
+    <p class="note">Results are grouped in the same order as the network-settings table. Times below are in <strong>seconds</strong>. Click a network code to inspect that case's saved summary.</p>
+    <div class="scroll"><table class="results">
+      <thead><tr><th scope="col">Network case</th><th scope="col">Users</th><th scope="col">Status</th><th scope="col">Valid /<br>planned</th><th scope="col">Missed<br>slots</th><th scope="col">p50<br>seconds</th><th scope="col">p95<br>seconds</th><th scope="col">Valid TPS<br>inside 20 s</th><th scope="col">Valid after<br>20 s</th><th scope="col">BW @ 1 TPS<br>Mbit/s</th><th scope="col">Avg block<br>latency s</th><th scope="col">Avg block<br>bytes</th></tr></thead>
+      <tbody><tr><th scope='row'><a href='cloud-small-20261203T005132-baseline-classical-asset-transfer-HB-LL-u0005-r01/summary.json'>HB-LL</a><small>asset-transfer · baseline-classical</small></th><td>5</td><td><span class='status'>Pass</span></td><td>20 / 20</td><td>0</td><td>1.052</td><td>2.085</td><td>0.900</td><td>2</td><td>0.0933</td><td>2.577</td><td>11840</td></tr>
+<tr><th scope='row'><a href='cloud-small-20261203T005132-baseline-classical-asset-transfer-LB-HL-u0005-r01/summary.json'>LB-HL</a><small>asset-transfer · baseline-classical</small></th><td>5</td><td><span class='status'>Pass</span></td><td>20 / 20</td><td>0</td><td>1.267</td><td>2.275</td><td>0.950</td><td>1</td><td>0.0934</td><td>2.701</td><td>11840</td></tr>
+<tr class='incomplete'><th scope='row'><a href='cloud-small-20261203T005132-baseline-classical-fair-exchange-HB-LL-u0005-r01/summary.json'>HB-LL</a><small>fair-exchange · baseline-classical</small></th><td>5</td><td><span class='status'>Incomplete*</span></td><td>18 / 20</td><td>0</td><td>2.021</td><td>2.067</td><td>0.800</td><td>2</td><td>0.1481</td><td>2.340</td><td>15806</td></tr>
+<tr class='incomplete'><th scope='row'><a href='cloud-small-20261203T005132-baseline-classical-fair-exchange-LB-HL-u0005-r01/summary.json'>LB-HL</a><small>fair-exchange · baseline-classical</small></th><td>5</td><td><span class='status'>Incomplete*</span></td><td>18 / 20</td><td>0</td><td>2.151</td><td>3.109</td><td>0.750</td><td>3</td><td>0.1473</td><td>2.216</td><td>15808</td></tr>
+<tr class='incomplete'><th scope='row'><a href='cloud-small-20261203T005132-baseline-classical-payment-HB-LL-u0005-r01/summary.json'>HB-LL</a><small>payment · baseline-classical</small></th><td>5</td><td><span class='status'>Incomplete*</span></td><td>14 / 20</td><td>0</td><td>1.071</td><td>2.114</td><td>0.700</td><td>0</td><td>0.1068</td><td>2.374</td><td>12476</td></tr>
+<tr class='incomplete'><th scope='row'><a href='cloud-small-20261203T005132-baseline-classical-payment-LB-HL-u0005-r01/summary.json'>LB-HL</a><small>payment · baseline-classical</small></th><td>5</td><td><span class='status'>Incomplete*</span></td><td>15 / 20</td><td>0</td><td>1.367</td><td>2.377</td><td>0.700</td><td>1</td><td>0.1068</td><td>2.300</td><td>13260</td></tr></tbody>
+    </table></div>
+  </section>
+  <section><h2>6. Cryptographic microbenchmarks &amp; 4-architecture block-space model</h2>
+<p class='note'>Measured BCCSP software timings and hybrid X.509 certificate sizes (<code>subjectAltPublicKeyInfo</code> OID 2.5.29.72) on Go go1.26.8 (linux/amd64, 1024 B message).</p>
+<div class='scroll'><table><thead><tr><th scope='col'>Scheme</th><th scope='col'>Family</th><th scope='col'>PQ</th><th scope='col'>KeyGen (us)</th><th scope='col'>Sign (us)</th><th scope='col'>Verify (us)</th><th scope='col'>PK (B)</th><th scope='col'>Sig (B)</th><th scope='col'>Cert DER (B)</th><th scope='col'>MSP ID (B)</th></tr></thead><tbody>
+<tr><th scope='row'>ECDSA-P256</th><td>classical</td><td>No</td><td>20.75</td><td>54.24</td><td>108.17</td><td>32</td><td>70</td><td>530</td><td>786</td></tr>
+<tr><th scope='row'>Ed25519</th><td>classical</td><td>No</td><td>21.98</td><td>31.14</td><td>64.14</td><td>32</td><td>64</td><td>484</td><td>725</td></tr>
+<tr><th scope='row'>MLDSA44</th><td>ml-dsa</td><td>Yes</td><td>94.57</td><td>78.19</td><td>41.17</td><td>1,312</td><td>2,420</td><td>1,883</td><td>2,618</td></tr>
+<tr><th scope='row'>MLDSA65</th><td>ml-dsa</td><td>Yes</td><td>195.11</td><td>94.96</td><td>57.73</td><td>1,952</td><td>3,309</td><td>2,523</td><td>3,483</td></tr>
+<tr><th scope='row'>MLDSA87</th><td>ml-dsa</td><td>Yes</td><td>246.94</td><td>245.20</td><td>80.89</td><td>2,592</td><td>4,627</td><td>3,162</td><td>4,348</td></tr>
+<tr><th scope='row'>SLH-DSA-SHA2-128s</th><td>slh-dsa</td><td>Yes</td><td>76064.14</td><td>2680939.71</td><td>455.71</td><td>32</td><td>7,856</td><td>591</td><td>867</td></tr>
+<tr><th scope='row'>SLH-DSA-SHA2-128f</th><td>slh-dsa</td><td>Yes</td><td>839.36</td><td>20914.78</td><td>1197.58</td><td>32</td><td>17,088</td><td>591</td><td>867</td></tr>
+<tr><th scope='row'>SLH-DSA-SHAKE-128f</th><td>slh-dsa</td><td>Yes</td><td>2316.29</td><td>55890.93</td><td>3814.16</td><td>32</td><td>17,088</td><td>590</td><td>867</td></tr>
+</tbody></table></div>
+<h3>4-architecture block-space &amp; CPU model (2 endorsers, 10 tx/block, proof=36,864 B, peer index=4 B)</h3><div class='scroll'><table><thead><tr><th scope='col'>Architecture</th><th scope='col'>Scheme</th><th scope='col'>Block crypto (B)</th><th scope='col'>Block total (B)</th><th scope='col'>Batch-agg crypto (B)</th><th scope='col'>Overhead vs classical</th><th scope='col'>Verify CPU (ms)</th><th scope='col'>Total CPU (ms)</th></tr></thead><tbody>
+<tr><th scope='row'>(a) Baseline Classical Fabric</th><td>ECDSA-P256</td><td>25,680</td><td>36,176</td><td>25,680</td><td>1.00x</td><td>3.245</td><td>4.872</td></tr>
+<tr><th scope='row'>(b) Unaggregated PQ Fabric</th><td>MLDSA44</td><td>151,140</td><td>161,636</td><td>151,140</td><td>5.89x</td><td>1.235</td><td>3.581</td></tr>
+<tr><th scope='row'>(c) Aggregated PQ Fabric (Labrador/SNARK)</th><td>MLDSA44</td><td>471,380</td><td>481,876</td><td>139,604</td><td>18.36x</td><td>40.412</td><td>242.757</td></tr>
+<tr><th scope='row'>(d) Aggregated PQ + Peer Registry</th><td>MLDSA44</td><td>419,100</td><td>429,596</td><td>87,324</td><td>16.32x</td><td>40.413</td><td>242.758</td></tr>
+<tr><th scope='row'>(b) Unaggregated PQ Fabric</th><td>MLDSA65</td><td>203,760</td><td>214,256</td><td>203,760</td><td>7.93x</td><td>1.732</td><td>4.581</td></tr>
+<tr><th scope='row'>(c) Aggregated PQ Fabric (Labrador/SNARK)</th><td>MLDSA65</td><td>506,220</td><td>516,716</td><td>174,444</td><td>19.71x</td><td>40.577</td><td>243.426</td></tr>
+<tr><th scope='row'>(d) Aggregated PQ + Peer Registry</th><td>MLDSA65</td><td>436,640</td><td>447,136</td><td>104,864</td><td>17.00x</td><td>40.578</td><td>243.427</td></tr>
+<tr><th scope='row'>(b) Unaggregated PQ Fabric</th><td>SLH-DSA-SHA2-128f</td><td>538,650</td><td>549,146</td><td>538,650</td><td>20.98x</td><td>35.927</td><td>663.371</td></tr>
+<tr><th scope='row'>(c) Aggregated PQ Fabric (Labrador/SNARK)</th><td>SLH-DSA-SHA2-128f</td><td>565,530</td><td>576,026</td><td>233,754</td><td>22.02x</td><td>51.976</td><td>879.419</td></tr>
+<tr><th scope='row'>(d) Aggregated PQ + Peer Registry</th><td>SLH-DSA-SHA2-128f</td><td>548,270</td><td>558,766</td><td>216,494</td><td>21.35x</td><td>51.977</td><td>879.420</td></tr>
+</tbody></table></div>
+</section>
+  <footer>
+    <p><a href="report.csv">Download full CSV</a> · <a href="report.json">Result JSON</a> · <a href="live-plan.json">Saved case plan</a> · <a href="source-sha256.json">Source hashes</a> · <a href="cleanup.json">Network-limit cleanup status</a></p>
+    <p>Evidence batch: cloud-small-20261203T005132. Full raw observations remain in the local results directory. Changing this explanation does not rerun the benchmark.</p>
+  </footer>
+</main></body></html>

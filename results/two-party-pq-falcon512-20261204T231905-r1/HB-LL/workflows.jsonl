@@ -1,0 +1,10 @@
+{"workflow":"asset-transfer","round":1,"total_seconds":4.092591139,"setup_seconds":2.045313705,"tx_seconds":2.038978067,"verify_seconds":0.005676619,"tx_count":1,"valid_tx_count":1,"verified":true}
+{"workflow":"asset-transfer","round":2,"total_seconds":4.100336124,"setup_seconds":2.032180877,"tx_seconds":2.060323053,"verify_seconds":0.005078113,"tx_count":1,"valid_tx_count":1,"verified":true}
+{"workflow":"payment","round":1,"total_seconds":2.079062306,"setup_seconds":0,"tx_seconds":2.068712026,"verify_seconds":0.00751739,"tx_count":1,"valid_tx_count":1,"verified":true}
+{"workflow":"payment","round":2,"total_seconds":2.060353714,"setup_seconds":0,"tx_seconds":2.048842883,"verify_seconds":0.008597333,"tx_count":1,"valid_tx_count":1,"verified":true}
+{"workflow":"channel","round":1,"total_seconds":6.240201734,"setup_seconds":0,"tx_seconds":6.211542358,"verify_seconds":0.006443894,"tx_count":3,"valid_tx_count":3,"verified":true}
+{"workflow":"channel","round":2,"total_seconds":6.161675796,"setup_seconds":0,"tx_seconds":6.148488663999999,"verify_seconds":0.00726607,"tx_count":3,"valid_tx_count":3,"verified":true}
+{"workflow":"fair-exchange-htlc","round":1,"total_seconds":4.111292744,"setup_seconds":0,"tx_seconds":4.094751797,"verify_seconds":0.00734542,"tx_count":2,"valid_tx_count":2,"verified":true}
+{"workflow":"fair-exchange-htlc","round":2,"total_seconds":4.115297193,"setup_seconds":0,"tx_seconds":4.105800503,"verify_seconds":0.005985303,"tx_count":2,"valid_tx_count":2,"verified":true}
+{"workflow":"fair-exchange-dvp","round":1,"total_seconds":6.241349931,"setup_seconds":2.099877506,"tx_seconds":4.121656931,"verify_seconds":0.012387291,"tx_count":2,"valid_tx_count":2,"verified":true}
+{"workflow":"fair-exchange-dvp","round":2,"total_seconds":6.193084245,"setup_seconds":2.048889827,"tx_seconds":4.114747909,"verify_seconds":0.013062789,"tx_count":2,"valid_tx_count":2,"verified":true}

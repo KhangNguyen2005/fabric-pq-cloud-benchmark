@@ -1,0 +1,305 @@
+{
+  "run_id": "cloud-small-20261203T005132-baseline-classical-payment-HB-LL-u0005-r01",
+  "app": "payment",
+  "crypto_mode": "baseline-classical",
+  "signature_scheme": "ecdsa-p256",
+  "milestone_b_accepted": false,
+  "run_passed": false,
+  "user_count": 5,
+  "max_in_flight": 16,
+  "bandwidth": {
+    "app": "payment",
+    "block_metrics": {
+      "block_count": 9,
+      "block_numbers": [
+        785,
+        786,
+        787,
+        788,
+        789,
+        790,
+        791,
+        792,
+        793
+      ],
+      "block_events_observed": 9,
+      "block_creation_latency_seconds": {
+        "count": 8,
+        "min": 1.9929616669999999,
+        "mean": 2.3736784262499997,
+        "p50": 2.005270333,
+        "p95": 3.045399223,
+        "max": 3.045399223
+      },
+      "commit_block_intervals_seconds": {
+        "count": 8,
+        "min": 1.9951943380000001,
+        "mean": 2.3739654577500002,
+        "p50": 2.003292213,
+        "p95": 3.045468208,
+        "max": 3.045468208
+      },
+      "event_block_intervals_seconds": {
+        "count": 8,
+        "min": 1.9929616669999999,
+        "mean": 2.3736784262499997,
+        "p50": 2.005270333,
+        "p95": 3.045399223,
+        "max": 3.045399223
+      },
+      "block_size_bytes": {
+        "count": 9,
+        "total": 112280,
+        "min": 6196,
+        "mean": 12475.555555555555,
+        "p50": 11336,
+        "p95": 16471,
+        "max": 16471
+      },
+      "tx_size_bytes": {
+        "proposal_bytes": {
+          "count": 20,
+          "total": 25109,
+          "min": 1255,
+          "mean": 1255.45,
+          "p50": 1255,
+          "p95": 1256,
+          "max": 1256
+        },
+        "endorsement_bytes": {
+          "count": 20,
+          "total": 102568,
+          "min": 5125,
+          "mean": 5128.4,
+          "p50": 5129,
+          "p95": 5131,
+          "max": 5131
+        },
+        "tx_bytes": {
+          "count": 20,
+          "total": 104016,
+          "min": 5197,
+          "mean": 5200.8,
+          "p50": 5202,
+          "p95": 5204,
+          "max": 5204
+        }
+      },
+      "blocks": [
+        {
+          "block_number": 785,
+          "first_observed_at": "2026-12-03T00:53:20.890023189Z",
+          "event_observed_at": "2026-12-03T00:53:20.892331508Z",
+          "block_bytes": 11334,
+          "event_tx_count": 2,
+          "commit_count": 2,
+          "total_tx_bytes": 10401,
+          "total_proposal_bytes": 2511
+        },
+        {
+          "block_number": 786,
+          "first_observed_at": "2026-12-03T00:53:22.885217527Z",
+          "event_observed_at": "2026-12-03T00:53:22.885293175Z",
+          "block_bytes": 11336,
+          "event_tx_count": 2,
+          "commit_count": 2,
+          "total_tx_bytes": 10404,
+          "total_proposal_bytes": 2510
+        },
+        {
+          "block_number": 787,
+          "first_observed_at": "2026-12-03T00:53:24.88850974Z",
+          "event_observed_at": "2026-12-03T00:53:24.890563508Z",
+          "block_bytes": 16467,
+          "event_tx_count": 3,
+          "commit_count": 3,
+          "total_tx_bytes": 15600,
+          "total_proposal_bytes": 3768
+        },
+        {
+          "block_number": 788,
+          "first_observed_at": "2026-12-03T00:53:27.933977948Z",
+          "event_observed_at": "2026-12-03T00:53:27.935962731Z",
+          "block_bytes": 16471,
+          "event_tx_count": 3,
+          "commit_count": 3,
+          "total_tx_bytes": 15603,
+          "total_proposal_bytes": 3767
+        },
+        {
+          "block_number": 789,
+          "first_observed_at": "2026-12-03T00:53:30.890968578Z",
+          "event_observed_at": "2026-12-03T00:53:30.893199235Z",
+          "block_bytes": 16468,
+          "event_tx_count": 3,
+          "commit_count": 3,
+          "total_tx_bytes": 15601,
+          "total_proposal_bytes": 3765
+        },
+        {
+          "block_number": 790,
+          "first_observed_at": "2026-12-03T00:53:33.870618824Z",
+          "event_observed_at": "2026-12-03T00:53:33.870627045Z",
+          "block_bytes": 11335,
+          "event_tx_count": 2,
+          "commit_count": 2,
+          "total_tx_bytes": 10402,
+          "total_proposal_bytes": 2511
+        },
+        {
+          "block_number": 791,
+          "first_observed_at": "2026-12-03T00:53:35.872701166Z",
+          "event_observed_at": "2026-12-03T00:53:35.872814404Z",
+          "block_bytes": 11339,
+          "event_tx_count": 2,
+          "commit_count": 2,
+          "total_tx_bytes": 10406,
+          "total_proposal_bytes": 2510
+        },
+        {
+          "block_number": 792,
+          "first_observed_at": "2026-12-03T00:53:37.882218579Z",
+          "event_observed_at": "2026-12-03T00:53:37.882233985Z",
+          "block_bytes": 11334,
+          "event_tx_count": 2,
+          "commit_count": 2,
+          "total_tx_bytes": 10401,
+          "total_proposal_bytes": 2512
+        },
+        {
+          "block_number": 793,
+          "first_observed_at": "2026-12-03T00:53:39.881746851Z",
+          "event_observed_at": "2026-12-03T00:53:39.881758918Z",
+          "block_bytes": 6196,
+          "event_tx_count": 1,
+          "commit_count": 1,
+          "total_tx_bytes": 5198,
+          "total_proposal_bytes": 1255
+        }
+      ]
+    },
+    "cohort_received_bytes": 115595,
+    "cohort_seconds": 21.180305844,
+    "cohort_sent_bytes": 177506,
+    "crypto_mode": "baseline-classical",
+    "measurement_received_bytes": 109333,
+    "measurement_seconds": 20.000634805,
+    "measurement_sent_bytes": 157609,
+    "per_transaction_definition": "gRPC request/response messages including 5-byte gRPC framing; excludes HTTP/2/TLS",
+    "scope": "client to Org1 Gateway only; peer/orderer links excluded",
+    "signature_scheme": "ecdsa-p256",
+    "transport_definition": "TCP payload including TLS and HTTP/2; excludes TCP/IP headers, ACKs, retransmissions",
+    "workflow_metrics": {
+      "app": "payment",
+      "workflows_scheduled": 20,
+      "workflows_completed": 14,
+      "workflows_failed": 6,
+      "workflows_verified": 14,
+      "cohort_seconds": 21.180305844,
+      "workflows_per_second": 0.6609913994214559,
+      "measurement_seconds": 20.000634805,
+      "measurement_workflows_per_second": 0.699977782530188,
+      "workflow_latency_seconds": {
+        "count": 14,
+        "min": 1.050587794,
+        "mean": 1.4994288711428574,
+        "p50": 1.071099834,
+        "p95": 2.114163081,
+        "max": 2.114163081
+      }
+    },
+    "measurement_sent_mbps": 0.06304159904388594,
+    "measurement_received_mbps": 0.04373181194135603,
+    "measurement_total_mbps": 0.10677341098524198,
+    "cohort_transport_bytes_per_attempt": 14655.05,
+    "cohort_transport_bytes_per_valid": 20935.785714285714,
+    "grpc_request_bytes": 149417,
+    "grpc_response_bytes": 101620
+  },
+  "block_metrics": {
+    "block_count": 9,
+    "block_events_observed": 9,
+    "avg_block_creation_latency_s": 2.3736784262499997,
+    "block_creation_p50_s": 2.005270333,
+    "block_creation_p95_s": 3.045399223,
+    "avg_block_bytes": 12475.555555555555,
+    "total_block_bytes": 112280,
+    "avg_tx_bytes": 5200.8,
+    "avg_proposal_bytes": 1255.45,
+    "avg_endorsement_bytes": 5128.4
+  },
+  "workflow_metrics": {
+    "app": "payment",
+    "workflows_scheduled": 20,
+    "workflows_completed": 14,
+    "workflows_failed": 6,
+    "workflows_verified": 14,
+    "cohort_seconds": 21.180305844,
+    "workflows_per_second": 0.6609913994214559,
+    "measurement_seconds": 20.000634805,
+    "measurement_workflows_per_second": 0.699977782530188,
+    "workflow_latency_seconds": {
+      "count": 14,
+      "min": 1.050587794,
+      "mean": 1.4994288711428574,
+      "p50": 1.071099834,
+      "p95": 2.114163081,
+      "max": 2.114163081
+    }
+  },
+  "integrity_errors": [],
+  "scheduled_slots": 20,
+  "attempts": 20,
+  "missed_slots": 0,
+  "outcomes": {
+    "valid": 14,
+    "invalid": 6,
+    "not_submitted": 0,
+    "unresolved": 0
+  },
+  "per_user": {
+    "User1": {
+      "attempts": 10,
+      "valid": 7
+    },
+    "User2": {
+      "attempts": 0,
+      "valid": 0
+    },
+    "User3": {
+      "attempts": 10,
+      "valid": 7
+    },
+    "User4": {
+      "attempts": 0,
+      "valid": 0
+    },
+    "User5": {
+      "attempts": 0,
+      "valid": 0
+    }
+  },
+  "setup_verified": true,
+  "state_checks": 20,
+  "matching_states": 14,
+  "state_query_errors": 0,
+  "unresolved_state_expectations": 0,
+  "measurement_seconds": 20,
+  "target_offered_tps": 1.0,
+  "actual_attempted_tps": 1.0,
+  "client_observed_valid_completions_in_window": 14,
+  "client_observed_valid_completions_tps": 0.7,
+  "client_observed_valid_completions_in_drain": 0,
+  "eventual_cohort_success_fraction": 0.7,
+  "cohort_interval_seconds": 21.062632353,
+  "eventual_cohort_valid_per_second": 0.6646842505422142,
+  "latency_seconds": {
+    "sample_count": 14,
+    "p50": 1.07106511,
+    "p95": 2.114123526,
+    "percentile_method": "nearest rank",
+    "excludes": "reconciled outcomes without an original valid completion observation"
+  },
+  "reconciled_valid_without_original_latency": 0,
+  "error_codes": {}
+}
